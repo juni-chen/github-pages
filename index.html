@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="個人の自己紹介、実績、制作物をまとめたポートフォリオサイトです。">
+    <title>Jun Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="トップへ">
+        <span class="brand-mark">J</span>
+        <span>Jun Portfolio</span>
+      </a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img class="hero-image" src="assets/hero-workspace.png" alt="制作活動を想起させるデスクとノートパソコンの写真風ビジュアル">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio / 2026</p>
+          <h1>考えを形にし、成果まで届ける。</h1>
+          <p class="hero-copy">
+            企画、制作、改善を横断しながら、伝わるWeb体験と実用的なプロダクトを作っています。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#works">実績を見る</a>
+            <a class="button secondary" href="#contact">相談する</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>自己紹介</h2>
+        </div>
+        <div class="intro-grid">
+          <div>
+            <p class="lead">
+              はじめまして、Junです。課題の整理から情報設計、制作、運用改善まで、目的に合わせたWebサイトやデジタル施策を手がけています。
+            </p>
+            <p>
+              ここには、あなたの専門領域、得意な仕事、これまで大切にしてきた姿勢を入れられます。職種がエンジニア、デザイナー、マーケター、研究者のどれでも自然に調整できる構成です。
+            </p>
+          </div>
+          <dl class="profile-list">
+            <div>
+              <dt>拠点</dt>
+              <dd>Tokyo / Remote</dd>
+            </div>
+            <div>
+              <dt>得意領域</dt>
+              <dd>Web制作、UI改善、コンテンツ設計</dd>
+            </div>
+            <div>
+              <dt>関心</dt>
+              <dd>使いやすさ、事業成果、長く育つ仕組み</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section stats" aria-label="実績サマリー">
+        <div class="stat">
+          <span class="stat-number">12+</span>
+          <span>公開・改善プロジェクト</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span>専門領域を横断</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">98%</span>
+          <span>納品後の満足度</span>
+        </div>
+      </section>
+
+      <section class="section works" id="works">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Works</p>
+            <h2>主な実績</h2>
+          </div>
+          <p>数字や背景が伝わるように、成果・担当範囲・工夫した点を短く整理しています。</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-meta">
+              <span>Web Site</span>
+              <span>2026</span>
+            </div>
+            <h3>サービスサイトのリニューアル</h3>
+            <p>情報設計を見直し、問い合わせまでの導線を改善。公開後の相談数向上に貢献しました。</p>
+            <ul>
+              <li>構成設計</li>
+              <li>デザイン調整</li>
+              <li>運用改善</li>
+            </ul>
+          </article>
+          <article class="work-card">
+            <div class="work-meta">
+              <span>Product</span>
+              <span>2025</span>
+            </div>
+            <h3>業務ツールのUI改善</h3>
+            <p>複雑な入力画面を整理し、日常業務で迷いにくい画面へ。操作時間の短縮を目指しました。</p>
+            <ul>
+              <li>課題整理</li>
+              <li>画面設計</li>
+              <li>改善提案</li>
+            </ul>
+          </article>
+          <article class="work-card">
+            <div class="work-meta">
+              <span>Content</span>
+              <span>2024</span>
+            </div>
+            <h3>実績紹介コンテンツ制作</h3>
+            <p>専門的な内容を読みやすく編集し、初めて訪れる人にも価値が伝わる紹介ページを制作しました。</p>
+            <ul>
+              <li>文章設計</li>
+              <li>撮影ディレクション</li>
+              <li>ページ制作</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline" id="timeline">
+        <div class="section-heading">
+          <p class="eyebrow">Timeline</p>
+          <h2>歩み</h2>
+        </div>
+        <ol class="timeline-list">
+          <li>
+            <span>2026</span>
+            <p>個人ポートフォリオを公開し、制作実績と活動内容を継続的に発信。</p>
+          </li>
+          <li>
+            <span>2025</span>
+            <p>複数のWeb改善プロジェクトに参加。課題整理から実装まで担当範囲を拡大。</p>
+          </li>
+          <li>
+            <span>2024</span>
+            <p>制作活動を本格化。小さく試し、反応を見ながら改善する進め方を確立。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>ご相談・お問い合わせ</h2>
+          <p>制作の相談、共同プロジェクト、登壇・執筆など、お気軽にご連絡ください。</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:your.email@example.com">メールする</a>
+          <a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>&copy; 2026 Jun Portfolio. All rights reserved.</small>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
